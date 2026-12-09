@@ -1,0 +1,52 @@
+{
+  "Интерпретатор": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "Зависимости": {
+    "simpy": "4.1.1",
+    "dash": "3.4.0",
+    "plotly": "6.9.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pytest": "9.2.0"
+  },
+  "Автоматические тесты": "...............................                                          [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\dash\\testing\\plugin.py:104\n  C:\\Users\\AnnaA\\Desktop\\Pizzeria_model_dev\\pizzeria_model\\.venv\\Lib\\site-packages\\dash\\testing\\plugin.py:104: PytestRemovedIn10Warning: The hookimpl pytest_addhooks uses old-style configuration options (marks or attributes).\n  Please use the pytest.hookimpl(tryfirst=True) decorator instead\n   to configure the hooks.\n   See https://docs.pytest.org/en/latest/deprecations.html#configuring-hook-specs-impls-using-markers\n    @pytest.mark.tryfirst\n\n.venv\\Lib\\site-packages\\dash\\development\\base_component.py:454\n  C:\\Users\\AnnaA\\Desktop\\Pizzeria_model_dev\\pizzeria_model\\.venv\\Lib\\site-packages\\dash\\development\\base_component.py:454: DeprecationWarning: \n  The dash_table.DataTable will be removed from the builtin dash components in a future major version.\n  We recommend using dash-ag-grid as a replacement. Install with `pip install dash[ag-grid]`.\n  \n    warnings.warn(DeprecationWarning(textwrap.dedent(deprecation_message)))\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n31 passed, 2 warnings in 16.83s\n",
+  "Полная смена и статистика": {
+    "end": 531.9673788358317,
+    "orders": 355,
+    "pct": [
+      100.0,
+      100.0
+    ],
+    "counts": [
+      188,
+      128
+    ],
+    "mean": [
+      17.398520349706622,
+      37.17798670879015
+    ],
+    "total_mean": 25.410456090094886,
+    "satisfaction": 100.0,
+    "loads": [
+      53.52785657651196,
+      60.95398171735681,
+      68.15786963434607,
+      61.03046597523304
+    ],
+    "queue": 0.13664316565236406,
+    "repeats": 1,
+    "error": [
+      0.0,
+      0.0
+    ],
+    "border": false,
+    "valid": true
+  },
+  "Эксперимент": {
+    "status": "Завершён",
+    "runs": 50,
+    "checked": 5,
+    "total": 24
+  },
+  "Интерфейс": "200 OK",
+  "status": "Проверка пройдена"
+}

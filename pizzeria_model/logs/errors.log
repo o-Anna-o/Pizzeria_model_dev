@@ -1,0 +1,7 @@
+2026-12-09 18:41:53,562 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 19, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 166, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+

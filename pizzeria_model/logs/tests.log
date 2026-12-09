@@ -1,0 +1,426 @@
+2026-12-09 18:35:27,007 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 18:35:27,008 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 18:35:27,009 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 18:35:27,010 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 18:35:27,011 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 18:35:27,012 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 18:35:28,840 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 18:35:28,842 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 18:35:29,614 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 18:35:29,678 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 18:35:29,897 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 18:35:30,025 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 18:35:30,174 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 18:35:30,323 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 18:35:30,469 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 18:35:30,639 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 18:35:30,640 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 18:35:30,641 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 18:35:30,642 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 18:35:30,643 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 18:35:30,645 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 18:35:30,646 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 18:35:30,647 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 18:35:30,649 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 18:35:30,650 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 18:35:30,651 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 18:38:52,643 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 18:38:53,403 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 18:38:53,405 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 18:38:53,406 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 18:38:53,407 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 18:38:53,408 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 18:38:53,409 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 18:38:53,410 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 18:38:55,286 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 18:38:55,288 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 18:38:56,030 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 18:38:56,104 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 18:38:56,161 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 18:38:57,244 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 18:38:58,269 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 18:39:03,260 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 18:39:10,980 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 18:39:21,973 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 18:39:21,980 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 18:39:21,982 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 18:39:21,984 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 18:39:21,986 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 18:39:21,993 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 18:39:21,994 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 18:39:21,996 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 18:39:21,998 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 18:39:22,000 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 18:39:22,002 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 18:40:07,710 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 18:40:08,458 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 18:40:08,459 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 18:40:08,460 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 18:40:08,461 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 18:40:08,462 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 18:40:08,464 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 18:40:08,465 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 18:40:10,412 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 18:40:10,413 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 18:40:11,244 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 18:40:12,015 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 18:40:12,089 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 18:40:12,147 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 18:40:12,284 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 18:40:12,427 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 18:40:12,583 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 18:40:12,731 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 18:40:12,908 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 18:40:12,909 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 18:40:12,910 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 18:40:12,911 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 18:40:12,912 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 18:40:12,914 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 18:40:12,915 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 18:40:12,916 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 18:40:12,917 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 18:40:12,918 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 18:40:12,920 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 18:41:46,741 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 18:41:47,459 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 18:41:47,460 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 18:41:47,461 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 18:41:47,462 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 18:41:47,463 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 18:41:47,464 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 18:41:47,465 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 18:41:49,194 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 18:41:49,195 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 18:41:49,905 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 18:41:51,996 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 18:41:52,722 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 18:41:52,796 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 18:41:52,866 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 18:41:53,016 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 18:41:53,169 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 18:41:53,291 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 18:41:53,418 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 18:41:53,542 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 18:41:53,543 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 18:41:53,544 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 18:41:53,545 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 18:41:53,546 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 18:41:53,548 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 18:41:53,549 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 18:41:58,541 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 18:41:58,542 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 18:41:58,544 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 18:41:58,545 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 18:41:58,547 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 18:42:58,920 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 18:42:59,664 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 18:42:59,665 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 18:42:59,666 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 18:42:59,667 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 18:42:59,668 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 18:42:59,669 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 18:42:59,669 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 18:43:01,559 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 18:43:01,560 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 18:43:02,339 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 18:43:04,618 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 18:43:05,363 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 18:43:05,427 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 18:43:05,491 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 18:43:05,654 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 18:43:05,783 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 18:43:05,909 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 18:43:06,057 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 18:43:06,212 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 18:43:06,213 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 18:43:06,214 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 18:43:06,215 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 18:43:06,216 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 18:43:06,218 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 18:43:06,219 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 18:43:06,234 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 18:43:07,786 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 18:43:07,789 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 18:43:07,790 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 18:43:07,791 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 18:43:07,792 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 21:32:19,787 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 21:32:20,714 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 21:32:20,716 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 21:32:20,719 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 21:32:20,722 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 21:32:20,727 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 21:32:20,733 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 21:32:20,737 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 21:32:23,037 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 21:32:23,039 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 21:32:24,017 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 21:32:26,572 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 21:32:27,638 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 21:32:27,748 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 21:32:27,824 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 21:32:28,004 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 21:32:28,167 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 21:32:28,361 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 21:32:28,535 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 21:32:28,711 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 21:32:28,713 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 21:32:28,716 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 21:32:28,719 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 21:32:28,721 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 21:32:28,723 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 21:32:28,727 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 21:32:28,750 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 21:32:30,492 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 21:32:30,495 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 21:32:30,497 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 21:32:30,509 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 21:32:30,512 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:22:01,130 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:22:02,115 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:22:02,117 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:22:02,119 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:22:02,121 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:22:02,122 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:22:02,124 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:22:02,125 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:22:04,297 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:22:04,300 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:22:05,356 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:22:07,704 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:22:08,489 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:22:08,577 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:22:08,694 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:22:08,827 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:22:08,982 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:22:09,132 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:22:09,276 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:22:09,433 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:22:09,435 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:22:09,437 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:22:09,439 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:22:09,441 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:22:09,444 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:22:09,446 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:22:09,463 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:22:10,955 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:22:10,957 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:22:10,960 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:22:10,962 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:22:10,965 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:22:19,863 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:22:20,720 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:22:23,532 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:22:24,339 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:22:35,910 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:22:36,702 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:22:36,704 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:22:36,705 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:22:36,706 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:22:36,706 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:22:36,707 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:22:36,708 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:22:38,383 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:22:38,384 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:22:39,171 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:22:41,796 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:22:42,596 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:22:42,673 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:22:42,751 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:22:42,914 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:22:43,068 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:22:43,226 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:22:43,385 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:22:43,542 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:22:43,543 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:22:43,545 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:22:43,546 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:22:43,547 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:22:43,548 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:22:43,550 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:22:43,597 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:22:45,106 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:22:45,108 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:22:45,110 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:22:45,111 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:22:45,113 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:42:09,939 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:42:14,344 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:42:14,345 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:42:14,346 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:42:14,348 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:42:14,350 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:42:14,353 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:42:14,354 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:42:16,417 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:42:16,419 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:42:17,281 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:42:19,679 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:42:24,036 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:42:24,112 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:42:24,204 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:42:24,416 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:42:24,581 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:42:24,756 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:42:24,922 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:42:25,095 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:42:25,097 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:42:25,099 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:42:25,102 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:42:25,105 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:42:25,108 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:42:25,111 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:42:25,132 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:42:27,020 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:42:27,023 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:42:27,026 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:42:27,030 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:42:27,033 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:42:49,724 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:42:53,917 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:42:53,919 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:42:53,921 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:42:53,924 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:42:53,926 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:42:53,928 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:42:53,931 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:42:55,900 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:42:55,902 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:42:56,713 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:42:59,064 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:43:02,995 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:43:03,084 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:43:03,168 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:43:03,341 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:43:03,500 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:43:03,668 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:43:03,826 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:43:03,982 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:43:03,984 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:43:03,987 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:43:03,990 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:43:03,992 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:43:03,997 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:43:04,001 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:43:04,025 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:43:05,525 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:43:05,527 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:43:05,531 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:43:05,534 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:43:05,540 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:46:28,822 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:46:33,326 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:46:33,328 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:46:33,330 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:46:33,331 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:46:33,333 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:46:33,334 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:46:33,335 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:46:35,368 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:46:35,370 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:46:36,196 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:46:38,525 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:46:42,410 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:46:42,517 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:46:42,584 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:46:42,718 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:46:42,850 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:46:43,026 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:46:43,266 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:46:43,438 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:46:43,440 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:46:43,443 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:46:43,446 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:46:43,449 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:46:43,452 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:46:43,454 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:46:43,471 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:46:45,054 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:46:45,057 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:46:45,060 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:46:45,062 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:46:45,064 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
+2026-12-09 22:46:48,187 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:46:48,983 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:46:51,868 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:46:56,669 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:47:10,135 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_controls passed 
+2026-12-09 22:47:14,517 INFO conftest.py:11 pytest_runtest_logreport tests/test_callbacks.py::test_experiment_poll passed 
+2026-12-09 22:47:14,518 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg0] passed 
+2026-12-09 22:47:14,519 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg1] passed 
+2026-12-09 22:47:14,520 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg2] passed 
+2026-12-09 22:47:14,521 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg3] passed 
+2026-12-09 22:47:14,522 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_invalid[cfg4] passed 
+2026-12-09 22:47:14,522 INFO conftest.py:11 pytest_runtest_logreport tests/test_config.py::test_cost passed 
+2026-12-09 22:47:16,655 INFO conftest.py:11 pytest_runtest_logreport tests/test_distributions.py::test_distributions passed 
+2026-12-09 22:47:16,656 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_select passed 
+2026-12-09 22:47:17,493 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_boundary_runs passed 
+2026-12-09 22:47:19,790 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_additional_repetitions passed 
+2026-12-09 22:47:23,630 INFO conftest.py:11 pytest_runtest_logreport tests/test_experiment.py::test_search passed 
+2026-12-09 22:47:23,707 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_full_shift passed 
+2026-12-09 22:47:23,783 INFO conftest.py:11 pytest_runtest_logreport tests/test_integration.py::test_dash passed 
+2026-12-09 22:47:23,965 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[10] passed 
+2026-12-09 22:47:24,124 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[50] passed 
+2026-12-09 22:47:24,281 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[100] passed 
+2026-12-09 22:47:24,439 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[500] passed 
+2026-12-09 22:47:24,587 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_speed[1000] passed 
+2026-12-09 22:47:24,589 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[0.5833333333333334-35 \u0441\u0435\u043a] passed 
+2026-12-09 22:47:24,590 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[7.533333333333333-7 \u043c\u0438\u043d 32 \u0441\u0435\u043a] passed 
+2026-12-09 22:47:24,591 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[67-1 \u0447 7 \u043c\u0438\u043d] passed 
+2026-12-09 22:47:24,592 INFO conftest.py:11 pytest_runtest_logreport tests/test_model_time.py::test_duration[480-8 \u0447 0 \u043c\u0438\u043d] passed 
+2026-12-09 22:47:24,594 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[False-15-15] passed 
+2026-12-09 22:47:24,595 INFO conftest.py:11 pytest_runtest_logreport tests/test_process.py::test_single[True-35-55] passed 
+2026-12-09 22:47:24,618 ERROR journal.py:38 failure Traceback (most recent call last):
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\tests\test_replay.py", line 21, in test_error_context_and_replay
+    model.validate()
+  File "C:\Users\AnnaA\Desktop\Pizzeria_model_dev\pizzeria_model\model.py", line 169, in validate
+    raise RuntimeError("Нарушена вместимость ресурса")
+RuntimeError: Нарушена вместимость ресурса
+
+2026-12-09 22:47:26,362 INFO conftest.py:11 pytest_runtest_logreport tests/test_replay.py::test_error_context_and_replay passed 
+2026-12-09 22:47:26,364 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_four_slots_join_and_fifo passed 
+2026-12-09 22:47:26,365 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_shared_fifo passed 
+2026-12-09 22:47:26,366 INFO conftest.py:11 pytest_runtest_logreport tests/test_resources.py::test_courier_returns_before_reuse passed 
+2026-12-09 22:47:26,368 INFO conftest.py:11 pytest_runtest_logreport tests/test_statistics.py::test_observation passed 
