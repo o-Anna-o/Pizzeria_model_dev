@@ -4,11 +4,16 @@
 .order-pane>.panel,.event-pane{resize:both;overflow:auto;min-height:145px}
 .order-pane>.panel{width:250px;min-width:190px;max-width:48vw}
 .event-pane{display:none}
-.journal-view{grid-template-columns:minmax(0,1fr)}
-.journal-view main,.journal-view .order-pane{display:none}
-.journal-view>.event-pane{display:block;width:100%;height:55vh;max-width:100%}
-.journal-view>aside:first-child>.panel{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
-.journal-view label{min-width:100px;flex:1}
-.journal-view .buttons{display:flex;gap:4px;flex-wrap:wrap}
-.journal-view .buttons button{width:auto}
+.workspace:has(#journal:target){grid-template-columns:minmax(0,1fr)}
+.workspace:has(#journal:target) main,.workspace:has(#journal:target) .order-pane{display:none}
+.workspace:has(#journal:target)>.event-pane{display:block;width:100%;height:55vh;max-width:100%}
+.workspace:has(#journal:target)>aside:first-child>.panel{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.workspace:has(#journal:target) label{min-width:100px;flex:1}
+.workspace:has(#journal:target) .buttons{display:flex;gap:4px;flex-wrap:wrap}
+.workspace:has(#journal:target) .buttons button{width:auto}
 @media(max-width:900px){.workspace{grid-template-columns:minmax(0,1fr)}.order-pane>.panel{max-width:100%}}
+
+.workspace main,.workspace main>.panel,.workspace .dash-graph{min-width:0}
+#scheme{height:430px}
+#hud{margin-top:24px}
+#analytics .dash-graph{margin:18px 0}
