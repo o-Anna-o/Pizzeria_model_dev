@@ -175,7 +175,7 @@ visual = html.Div([
     html.Section([html.H3("Журнал событий"),html.Div(id="events")],id="journal",className="panel event-pane")
 ],id="workspace",className="workspace")
 experiment = html.Div([
-    panel(html.H3("Параметры эксперимента"),demand("ed"),html.Div(["Ресурс","От","До"],className="range"),
+    panel(html.H3("Параметры эксперимента"),demand("ed"),html.Div([html.Span("Ресурс"),html.Span("От"),html.Span("До")],className="range range-header"),
           *[html.Div([n,number(f"lo{i}",1,m),number(f"hi{i}",m,m)],className="range") for i,(n,m) in enumerate(zip(c.NAMES,c.LIMITS))],
           html.Button("Запустить эксперимент",id="launch"),html.Button("Остановить эксперимент",id="cancel")),
     html.Div([panel(html.H3("Ход эксперимента"),html.Div(id="progress")),

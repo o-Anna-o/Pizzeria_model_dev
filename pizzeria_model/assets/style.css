@@ -14,6 +14,7 @@
 @media(max-width:900px){.workspace{grid-template-columns:minmax(0,1fr)}.order-pane>.panel{max-width:100%}}
 
 .workspace main,.workspace main>.panel,.workspace .dash-graph{min-width:0}
+.range-header{font-size:13px;color:#b1bfcb;margin:12px 0 4px}
 #scheme{height:430px}
 #hud{margin-top:24px}
 #analytics .dash-graph{margin:18px 0}
