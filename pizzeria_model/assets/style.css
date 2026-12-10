@@ -15,6 +15,12 @@
 
 .workspace main,.workspace main>.panel,.workspace .dash-graph{min-width:0}
 .range-header{font-size:13px;color:#b1bfcb;margin:12px 0 4px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:0 2vw;min-height:54px}
+.topbar .tabs{padding:10px 0}
+.model-clock{text-align:right;display:flex;align-items:center;gap:10px}
+.model-clock small{font-size:13px;color:#b1bfcb}
+.model-clock strong{font-size:20px}
+@media(max-width:600px){.topbar{align-items:flex-start;gap:8px;flex-wrap:wrap}.model-clock{margin-left:auto}}
 #scheme{height:430px}
 #hud{margin-top:24px}
 #analytics .dash-graph{margin:18px 0}

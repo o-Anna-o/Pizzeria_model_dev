@@ -45,10 +45,7 @@ def handle_previous_layout():
                        for group in ("inputs", "state"))
     if outdated:
         logger("app").warning("Обновление устаревшей страницы для %s", output)
-        link = html.A("Обновить интерфейс", href="/", target="_self")
-        return jsonify(multi=True, response={}, sideUpdate={
-            "header-state": {"children": link.to_plotly_json()},
-        })
+        return jsonify(multi=True, response={})
 
 
 @app.server.after_request
@@ -185,9 +182,10 @@ experiment = html.Div([
         style_table={"overflowX":"auto","overflowY":"auto","maxHeight":"650px"},style_cell={"backgroundColor":"#17212c","color":"#e6e9ed","whiteSpace":"normal",
         "height":"auto","fontFamily":"inherit","border":"1px solid #33404b","padding":"7px"},
         style_header={"backgroundColor":"#263544","fontWeight":"bold"}),html.Div(id="detail"))])],className="experiment")
-app.layout = html.Div([dcc.Interval(id="tick",interval=500),html.Header([html.H1("Модель Пиццерии"),html.Div(id="header-state"),html.Div([html.Small("Модельное время"),html.Strong(id="clock")])]),
-    dcc.RadioItems([{"label":name,"value":name} for name,tip in (
+app.layout = html.Div([dcc.Interval(id="tick",interval=500),html.Header([html.H1("Модель Пиццерии")]),
+    html.Div([dcc.RadioItems([{"label":name,"value":name} for name,tip in (
         ("Моделирование","Открыть схему обслуживания"),("Эксперимент","Открыть подбор ресурсов"))],"Моделирование",inline=True,id="tab",className="tabs"),
+        html.Div([html.Small("Модельное время"),html.Strong(id="clock")],id="model-clock",className="model-clock")],className="topbar"),
     html.Nav([html.A("Параметры",href="#demand"),html.A("Аналитика",href="#analytics"),html.A("Журнал событий",href="#journal")],className="links",id="nav"),
     html.Div(visual,id="visual"),html.Div(experiment,id="experimental",style={"display":"none"})])
 
@@ -196,11 +194,11 @@ app.clientside_callback(
     """function(name) {
         const hidden = {display: "none"};
         return name === "Эксперимент"
-            ? [hidden, {}, hidden, "workspace"]
-            : [{}, hidden, {}, "workspace"];
+            ? [hidden, {}, hidden, "workspace", hidden]
+            : [{}, hidden, {}, "workspace", {}];
     }""",
     Output("visual","style"),Output("experimental","style"),Output("nav","style"),
-    Output("workspace","className"),Input("tab","value"),
+    Output("workspace","className"),Output("model-clock","style"),Input("tab","value"),
 )
 
 
@@ -209,11 +207,6 @@ def pick(data):
     if not data or not data.get("points"):
         return no_update
     return data["points"][0].get("customdata") or no_update
-
-
-@app.callback(Output("header-state","children"),Input("status","children"),Input("speed","value"))
-def header_state(status,speed):
-    return f"{status or 'Готово к запуску'} · ×{speed}"
 
 
 @app.callback(*[Output(k,"disabled") for k in ("demand","v0","v1","v2","v3")],Input("status","children"))
